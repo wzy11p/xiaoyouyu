@@ -1,0 +1,7 @@
+.DS_Store
+/dist/
+**/bin/
+**/obj/
+*.app/
+*.zip
+试剪记录/

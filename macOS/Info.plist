@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.xinman.edit-observer</string>
+<key>CFBundleExecutable</key><string>TrialObserver</string>
+<key>CFBundleName</key><string>小游鱼</string>
+<key>CFBundleDisplayName</key><string>小游鱼</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.4.3</string>
+<key>CFBundleVersion</key><string>8</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSScreenCaptureUsageDescription</key><string>点开始后，在本机保存你选定的剪映工程和选定的 Word 或 WPS 剧本的可见画面，供剪辑回看。</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
