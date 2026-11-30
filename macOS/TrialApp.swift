@@ -384,7 +384,7 @@ final class TrialApp: NSObject, NSApplicationDelegate, NSTableViewDataSource, NS
                     self.closeCalibration()
                 }
                 calibrationWindow=box
-                window.beginSheet(box)
+                window.beginSheet(box, completionHandler: nil)
             } catch {
                 busy=false; updateControls(); setStatus("取预览失败。\(error.localizedDescription)")
             }
